@@ -1,81 +1,179 @@
 # PradeepNath1 | 3D Interactive Portfolio
 
-\<p align="center">
-&#x20; \<img src="public/favicon.svg" alt="PradeepNath1 Logo" width="100" />
-\</p>
+![Portfolio](https://img.shields.io/badge/Portfolio-3D%20Interactive-2563EB?style=for-the-badge)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-3D%20Graphics-black?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)
 
-\<h3 align="center">
-&#x20; Computer Engineer | Full-Stack Developer | Graphic Designer
-\</h3>
+<p align="center">
 
-\<p align="center">
-&#x20; A modern, interactive, and responsive 3D personal portfolio showcasing my technical skills, creative work, projects, research, and professional journey.
-\</p>
+  **Computer Engineer | Full-Stack Developer | Graphic Designer**
 
-\<p align="center">
-&#x20; \<a href="[https://pradeepnath.com.np](https://pradeepnath.com.np)">\<strong>Visit Portfolio\</strong>\</a>
-&#x20; ·
-&#x20; \<a href="[https://github.com/PradeepNath1](https://github.com/PradeepNath1)">\<strong>GitHub Profile\</strong>\</a>
-\</p>
+  A modern, interactive, responsive 3D personal portfolio showcasing my technical skills, creative work, software projects, research interests, achievements, and professional journey.
+
+  **[Visit My Portfolio](https://pradeepnath.com.np)**
+
+  **[GitHub Profile](https://github.com/PradeepNath1)**
+
+</p>
+
+---
+
+## Table of Contents
+
+1. [About the Project](#about-the-project)
+2. [Project Vision](#project-vision)
+3. [Key Features](#key-features)
+4. [Technology Stack](#technology-stack)
+5. [Project Architecture](#project-architecture)
+6. [System Requirements](#system-requirements)
+7. [Installation and Setup](#installation-and-setup)
+8. [Running the Project](#running-the-project)
+9. [Production Build](#production-build)
+10. [Portfolio Customization](#portfolio-customization)
+11. [3D Environment and Interaction](#3d-environment-and-interaction)
+12. [Git and GitHub Workflow](#git-and-github-workflow)
+13. [Deployment with Vercel](#deployment-with-vercel)
+14. [Custom Domain Configuration](#custom-domain-configuration)
+15. [GitHub Pages Deployment](#github-pages-deployment)
+16. [Performance and Accessibility](#performance-and-accessibility)
+17. [Troubleshooting](#troubleshooting)
+18. [Future Development](#future-development)
+19. [Contact](#contact)
+20. [License](#license)
 
 ---
 
 ## About the Project
 
-**PradeepNath1 Portfolio** is a personal portfolio website designed to present my identity as a computer engineering student and technology enthusiast.
+**PradeepNath1 Portfolio** is a personal portfolio website developed to establish a professional digital identity and showcase my journey in computer engineering, software development, design, and technology.
 
-The website combines modern web technologies, interactive 3D graphics, smooth animations, and a clean user interface to create an engaging digital experience.
+The website combines modern frontend development with interactive 3D graphics, smooth animations, responsive layouts, and a clean user interface.
 
-The visual direction follows a **professional + futuristic hybrid design**, featuring a white, silver, and blue color palette with interactive 3D elements.
+Rather than presenting information through a traditional static portfolio, this project aims to create an engaging digital environment where visitors can explore my background, technical capabilities, projects, research, and professional interests.
 
-The portfolio is designed to be responsive, accessible, and optimized for deployment on modern hosting platforms.
+The design follows a **Professional + Futuristic Hybrid** concept with a white, silver, and blue visual theme.
 
-## Live Website
+### Personal Identity
 
-🌐 **Portfolio:** [https://pradeepnath.com.np](https://pradeepnath.com.np)
+| Category | Information |
+|---|---|
+| Name | Pradeep Nath |
+| Professional Headline | Computer Engineer |
+| Additional Roles | Full-Stack Developer and Graphic Designer |
+| Primary Interests | Software Engineering, Web Development, Technology and Design |
+| Portfolio Website | https://pradeepnath.com.np |
+| GitHub | https://github.com/PradeepNath1 |
+| Location | Nepal |
 
-💻 **GitHub:** [https://github.com/PradeepNath1](https://github.com/PradeepNath1)
+## Project Vision
 
-> Replace the links above if your actual GitHub username or deployed website URL differs.
+The main objective is to develop a professional digital portfolio that demonstrates both technical knowledge and creative capabilities.
+
+The project focuses on:
+
+- Establishing a professional online presence.
+- Presenting technical skills and development experience.
+- Showcasing software engineering projects.
+- Demonstrating practical knowledge of modern web technologies.
+- Presenting academic and research activities.
+- Highlighting achievements and professional contributions.
+- Providing a simple way for visitors to connect.
+- Exploring the integration of interactive 3D graphics into modern web applications.
 
 ## Key Features
 
-- **Interactive 3D Environment:** Three-dimensional visual elements powered by Three.js and React Three Fiber.
-- **Modern UI/UX:** Clean white, silver, and blue visual identity.
-- **Responsive Design:** Optimized for desktop, tablet, and mobile devices.
-- **Smooth Animations:** Motion effects and transitions using Framer Motion.
-- **Interactive Navigation:** Easy navigation between portfolio sections.
-- **Mouse Interaction:** Interactive 3D objects with mouse-based controls.
-- **Keyboard Controls:** Keyboard navigation support.
-- **About Me:** Personal introduction, background, and professional interests.
-- **Technical Skills:** Presentation of programming languages, tools, and technologies.
-- **Projects Showcase:** Dedicated section for software development and engineering projects.
-- **Experience:** Academic, technical, and organizational experience.
-- **Research:** Research interests and academic contributions.
-- **Achievements:** Recognition, certificates, and professional accomplishments.
-- **Contact Section:** Easy access to contact information.
-- **SEO Foundation:** Structured page metadata and search-engine-friendly content.
-- **Performance Conscious:** Optimized frontend architecture and responsive visual effects.
+### 1. Interactive 3D Experience
+
+- Three-dimensional graphics using Three.js.
+- React integration through React Three Fiber.
+- Interactive visual elements.
+- Mouse-based object interaction.
+- Smooth visual transitions.
+- Futuristic digital presentation.
+
+### 2. Modern User Interface
+
+- Professional white, silver, and blue color scheme.
+- Modern typography.
+- Clean layouts.
+- Responsive navigation.
+- Consistent spacing and visual hierarchy.
+- Smooth section transitions.
+
+### 3. Responsive Design
+
+The portfolio is designed to support:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Smartphones.
+
+### 4. Personal Introduction
+
+A dedicated section introducing my background, interests, technical journey, and professional goals.
+
+### 5. Technical Skills
+
+A structured presentation of programming languages, frameworks, development tools, and technical competencies.
+
+### 6. Projects Showcase
+
+A dedicated space for presenting software development projects, including their descriptions, technologies, repositories, and demonstrations.
+
+### 7. Experience and Activities
+
+A section highlighting academic activities, technical responsibilities, organizational involvement, and professional experience.
+
+### 8. Research and Publications
+
+A section for presenting research interests, academic work, technical reports, and research contributions.
+
+### 9. Achievements and Recognition
+
+A presentation of certificates, accomplishments, awards, and professional recognition.
+
+### 10. Contact Information
+
+A contact section that allows visitors to find professional contact details and connect through available communication platforms.
+
+---
 
 ## Technology Stack
 
-| Technology              | Purpose                               |
-| ----------------------- | ------------------------------------- |
-| React                   | Component-based user interface        |
-| Vite                    | Frontend development and build tool   |
-| JavaScript / TypeScript | Application logic                     |
-| Three.js                | 3D graphics rendering                 |
-| React Three Fiber       | React integration for Three.js        |
-| Drei                    | Reusable 3D helpers                   |
-| Framer Motion           | Animations and transitions            |
-| Lucide React            | Modern icon library                   |
-| CSS3                    | Styling and responsive layouts        |
-| Git & GitHub            | Version control and source management |
-| Vercel                  | Hosting and deployment                |
+The project uses modern frontend technologies to create an interactive and maintainable web application.
+
+| Technology | Purpose |
+|---|---|
+| React | Component-based user interface |
+| Vite | Development server and build tool |
+| JavaScript / TypeScript | Application programming |
+| Three.js | 3D graphics rendering |
+| React Three Fiber | React integration for Three.js |
+| Drei | Reusable 3D components and helpers |
+| Framer Motion | Animations and transitions |
+| Lucide React | Icons and interface elements |
+| HTML5 | Web application structure |
+| CSS3 | Styling and responsive layouts |
+| Git | Version control |
+| GitHub | Source code management |
+| Vercel | Application hosting and deployment |
+
+### Frontend Architecture
+
+The application follows a component-based architecture.
+
+React components are used to organize the interface into reusable sections, while Three.js and React Three Fiber provide the 3D rendering environment.
+
+Vite handles development and production builds.
+
+---
 
 ## Project Architecture
 
-The project follows a component-based structure to keep the code organized, maintainable, and scalable.
+The following is the documented JavaScript project structure.
 
 ```text
 PradeepNath1-Portfolio/
@@ -85,6 +183,7 @@ PradeepNath1-Portfolio/
 │   └── assets/
 │
 ├── src/
+│   │
 │   ├── components/
 │   │   ├── Navbar.jsx
 │   │   ├── Hero.jsx
@@ -109,22 +208,46 @@ PradeepNath1-Portfolio/
 └── README.md
 ```
 
-> The structure above describes the intended project organization. Keep it synchronized with the actual files in your repository.
+**Note:** This is the documented JavaScript structure. If your actual project uses TypeScript, use the actual `.tsx` and `.ts` filenames instead. The README structure should always match your repository.
 
-## Getting Started
+### Main Directory Explanation
 
-Follow these instructions to download, configure, and run the project locally.
+| Directory / File | Description |
+|---|---|
+| `public/` | Static assets and public resources |
+| `public/favicon.svg` | Website favicon |
+| `public/assets/` | Images and other static assets |
+| `src/` | Main application source code |
+| `src/components/` | Reusable React components |
+| `src/data.js` | Portfolio content and personal information |
+| `src/App.jsx` | Main application component |
+| `src/main.jsx` | Application entry point |
+| `src/styles.css` | Global styling |
+| `index.html` | Main HTML document |
+| `package.json` | Dependencies and npm scripts |
+| `vite.config.js` | Vite configuration |
+| `.gitignore` | Files excluded from Git |
+| `README.md` | Project documentation |
 
-### 1. Prerequisites
+---
 
-Install the following software:
+## System Requirements
 
-- Node.js 20.19+ or 22.12+
-- npm
-- Git
-- Visual Studio Code (recommended)
+Before installing the project, make sure your development environment meets the following requirements.
 
-Check your installed versions:
+| Requirement | Recommended Version |
+|---|---|
+| Operating System | Windows 10/11, Ubuntu Linux or macOS |
+| Node.js | 20.19+ or 22.12+ |
+| npm | Version included with Node.js |
+| Git | Latest stable version |
+| Code Editor | Visual Studio Code |
+| Browser | Latest Chrome, Firefox or Edge |
+| Internet | Required for initial dependency installation |
+
+### Verify Installation
+
+Open your terminal and execute:
 
 ```bash
 node -v
@@ -132,123 +255,189 @@ npm -v
 git --version
 ```
 
-### 2. Clone the Repository
+If the commands return version numbers, the required tools are available.
+
+---
+
+## Installation and Setup
+
+Follow these steps to run the project on your local computer.
+
+### Step 1: Clone the Repository
+
+Open your terminal:
 
 ```bash
 git clone https://github.com/PradeepNath1/PradeepNath1.git
 ```
 
-Navigate to the project directory:
+Navigate into the project directory:
 
 ```bash
 cd PradeepNath1
 ```
 
-> Update the clone URL if your repository has a different name.
+Replace the repository URL if your actual GitHub repository has a different name.
 
-### 3. Install Dependencies
+### Step 2: Open the Project in Visual Studio Code
+
+```bash
+code .
+```
+
+If the `code` command is unavailable, open Visual Studio Code and select:
+
+**File → Open Folder → Select the project directory**
+
+### Step 3: Install Dependencies
+
+Run:
 
 ```bash
 npm install
 ```
 
-### 4. Start Development Server
+This installs the packages defined in `package.json`.
+
+### Step 4: Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-Open the local development URL:
+Vite will display a local development URL.
+
+Normally:
 
 ```text
 http://localhost:5173
 ```
 
-Vite will automatically reload the application when you make changes to the source files.
+Open this address in your browser to view the portfolio.
 
-## Production Build
+---
 
-To generate an optimized production version:
+## Running the Project
+
+### Development Mode
+
+```bash
+npm run dev
+```
+
+Use development mode while editing the website.
+
+Changes to supported source files are automatically reflected in the browser.
+
+### Production Build
 
 ```bash
 npm run build
 ```
 
-To preview the production build locally:
+This creates an optimized production version of the application.
+
+### Preview Production Build
 
 ```bash
 npm run preview
 ```
 
-The generated production files will be available in:
+This allows you to preview the generated production application locally.
+
+### Build Output
+
+The production files are generated inside:
 
 ```text
 dist/
 ```
 
-## Personalization Guide
+The `dist/` directory is the folder that should be deployed to a static hosting provider.
 
-Before publishing, replace all sample information with accurate personal information.
+---
+
+## Portfolio Customization
+
+Before publishing, update the sample information and replace it with accurate personal details.
 
 ### 1. Update Personal Information
 
-Edit:
+Open:
 
 ```text
 src/data.js
 ```
 
-Update the following information:
+Update the profile information, including:
 
-- Full name
-- Professional headline
-- Email address
-- Location
-- GitHub profile
-- LinkedIn profile
-- Professional biography
-- Education
-- Skills
-- Experience
-- Projects
-- Research
-- Achievements
+- Full name.
+- Professional headline.
+- Biography.
+- Email address.
+- Location.
+- GitHub profile.
+- LinkedIn profile.
+- Profile image.
+- Professional interests.
 
-### 2. Update Projects
+### 2. Update Technical Skills
 
-Add your real projects with:
+Add only technologies and skills that you can confidently demonstrate.
 
-- Project title
-- Description
-- Technologies used
-- GitHub repository URL
-- Live demonstration URL
-- Project completion status
+Organize skills into relevant categories, such as:
 
-Use accurate project statuses such as:
+- Programming Languages.
+- Frontend Development.
+- Backend Development.
+- Database Management.
+- Software Development Tools.
+- Graphic Design.
+- Operating Systems.
+- Other Technical Skills.
 
-- Completed
-- In Development
-- Prototype
-- Research Phase
+### 3. Add Projects
 
-### 3. Add Profile Image
+Each project should ideally include:
 
-Place your portrait inside:
+- Project title.
+- Short description.
+- Project objectives.
+- Technologies used.
+- GitHub repository.
+- Live demonstration.
+- Development status.
+
+Use accurate project statuses:
+
+| Status | Meaning |
+|---|---|
+| Completed | Project development is finished |
+| In Development | Development is ongoing |
+| Prototype | An initial working model |
+| Research Phase | Project is being researched |
+
+### 4. Add Your Profile Image
+
+Place your profile image inside:
 
 ```text
 public/profile.jpg
 ```
 
-Update the avatar path in the profile data:
+If your application uses an avatar property in `src/data.js`, update it to:
 
 ```javascript
 avatar: "/profile.jpg"
 ```
 
-### 4. Update Social Links
+Make sure the component actually reads this property.
 
-Replace sample social links with your actual profiles.
+### 5. Update Social Media Links
+
+Replace sample URLs with your actual accounts.
+
+Example:
 
 ```javascript
 github: "https://github.com/PradeepNath1",
@@ -256,124 +445,145 @@ linkedin: "YOUR_LINKEDIN_PROFILE_URL",
 email: "YOUR_EMAIL_ADDRESS"
 ```
 
-### 5. Customize the Design
+These values are examples; adjust them to match your actual data structure.
 
-Modify:
+### 6. Customize Colors and Layout
+
+Open:
 
 ```text
 src/styles.css
 ```
 
-You can customize:
+You can modify:
 
-- Color palette
-- Typography
-- Background effects
-- 3D visual appearance
-- Animation speed
-- Responsive breakpoints
-- Section spacing
-- Navigation appearance
+- Primary and secondary colors.
+- Background colors.
+- Typography.
+- Section spacing.
+- Navigation design.
+- Button styles.
+- Animation effects.
+- Responsive breakpoints.
+- 3D scene layout.
 
-## Keyboard Controls
+### Suggested Color Palette
 
-The portfolio supports keyboard interaction alongside mouse controls.
+| Element | Color |
+|---|---|
+| Primary Blue | `#2563EB` |
+| Dark Blue | `#1E3A8A` |
+| Light Blue | `#DBEAFE` |
+| White | `#FFFFFF` |
+| Silver | `#E5E7EB` |
+| Dark Text | `#111827` |
+| Secondary Text | `#64748B` |
+| Background | `#F8FAFC` |
 
-| Key                | Action                                             |
-| ------------------ | -------------------------------------------------- |
-| `Alt + Arrow Down` | Navigate to the next section                       |
-| `Esc`              | Close an open menu or interaction, where supported |
-| Mouse Drag         | Rotate the interactive 3D object                   |
+---
 
-Actual controls depend on the components enabled in the current version.
+## 3D Environment and Interaction
 
-## Deployment Guide
+The portfolio uses Three.js and React Three Fiber to provide three-dimensional visual elements.
 
-### Option 1: Deploy Using Vercel (Recommended)
+### Technologies
 
-Vercel provides a straightforward deployment workflow for Vite applications.
+- Three.js
+- React Three Fiber
+- Drei
 
-**Step 1: Push the project to GitHub**
+### Interaction
+
+Depending on the implementation, visitors can interact with the 3D scene through:
+
+- Mouse movement.
+- Mouse dragging.
+- Interactive object rotation.
+- Keyboard navigation.
+- Responsive scene adjustments.
+
+### Graphics Performance
+
+The 3D experience should be tested on different devices and browsers.
+
+For devices with limited graphics performance, consider reducing:
+
+- Shadow quality.
+- Geometry complexity.
+- Particle count.
+- Animation intensity.
+- Rendering resolution.
+
+---
+
+## Git and GitHub Workflow
+
+GitHub is used to maintain the source code, track changes, and manage the development history.
+
+### Initial Repository Setup
+
+If Git has not already been initialized:
+
+```bash
+git init
+```
+
+Add all project files:
 
 ```bash
 git add .
+```
+
+Create the first commit:
+
+```bash
 git commit -m "Initial portfolio release"
-git push origin main
 ```
 
-**Step 2: Open Vercel**
-
-Visit:
-
-[https://vercel.com](https://vercel.com)
-
-Sign in using your GitHub account.
-
-**Step 3: Import Repository**
-
-1. Select **Add New Project**.
-2. Choose your GitHub repository.
-3. Import the portfolio project.
-
-**Step 4: Configure Build Settings**
-
-| Setting          | Value           |
-| ---------------- | --------------- |
-| Framework Preset | Vite            |
-| Build Command    | `npm run build` |
-| Output Directory | `dist`          |
-| Install Command  | `npm install`   |
-
-**Step 5: Deploy**
-
-Click **Deploy** and wait for the production build to complete.
-
-Vercel will provide a deployment URL.
-
-### Option 2: Connect a Custom Domain
-
-My custom domain:
-
-[**https://pradeepnath.com.np**](https://pradeepnath.com.np)
-
-To connect it:
-
-1. Open your Vercel project dashboard.
-2. Navigate to **Settings → Domains**.
-3. Add `pradeepnath.com.np`.
-4. Add the DNS records shown by Vercel to your domain provider's DNS management panel.
-5. Verify the domain in Vercel.
-6. Wait for DNS propagation and SSL certificate provisioning.
-
-**Important:** Use the exact DNS records displayed in your Vercel dashboard. Do not copy generic DNS values from another project.
-
-Once verification is complete, Vercel can serve your portfolio over HTTPS.
-
-## GitHub Workflow
-
-Recommended workflow for maintaining the portfolio:
+Set the main branch:
 
 ```bash
-# Check current changes
+git branch -M main
+```
+
+Connect the GitHub repository:
+
+```bash
+git remote add origin https://github.com/PradeepNath1/PradeepNath1.git
+```
+
+Push the project:
+
+```bash
+git push -u origin main
+```
+
+If your repository already has a remote named `origin`, do not add it again. Check it using:
+
+```bash
+git remote -v
+```
+
+### Updating the Repository
+
+Whenever you make changes:
+
+```bash
 git status
-
-# Stage changes
 git add .
-
-# Commit changes
 git commit -m "Update portfolio"
-
-# Push changes to GitHub
 git push origin main
 ```
 
-For larger updates, create a separate branch:
+### Creating a Development Branch
+
+For a new feature:
 
 ```bash
 git checkout -b feature/new-section
 ```
 
-After completing the changes:
+After completing the feature:
 
 ```bash
 git add .
@@ -381,53 +591,329 @@ git commit -m "Add new portfolio section"
 git push -u origin feature/new-section
 ```
 
-Open a Pull Request on GitHub to merge the changes into `main`.
-
-## Performance and Accessibility
-
-The project aims to provide:
-
-- Responsive layouts across screen sizes.
-- Accessible navigation and interactive controls.
-- Reduced-motion support where implemented.
-- Efficient component organization.
-- Optimized production builds.
-- Clear content hierarchy.
-- A graceful experience on devices with limited graphics performance.
-
-## Future Improvements
-
-Planned enhancements may include:
-
-- [ ] Advanced interactive 3D environment.
-- [ ] More detailed 3D computer-engineering workspace.
-- [ ] Interactive project demonstrations.
-- [ ] Dedicated project detail pages.
-- [ ] Blog and technical writing section.
-- [ ] Downloadable professional CV.
-- [ ] Backend-powered contact form.
-- [ ] Dark and light theme switching.
-- [ ] Advanced SEO and analytics.
-- [ ] Performance improvements for mobile devices.
-- [ ] Multilingual support (English and Nepali).
-
-## Contact
-
-For professional inquiries, collaboration, technical discussions, and project opportunities:
-
-| Platform  | Link                                                               |
-| --------- | ------------------------------------------------------------------ |
-| Portfolio | [https://pradeepnath.com.np](https://pradeepnath.com.np)           |
-| GitHub    | [https://github.com/PradeepNath1](https://github.com/PradeepNath1) |
-| LinkedIn  | Add your LinkedIn URL                                              |
-| Email     | Add your professional email                                        |
-
-## License
-
-This project is maintained as a personal portfolio.
-
-You may use the repository as a reference for learning and inspiration. Before reusing its source code, graphics, branding, or other assets, check their respective licenses and obtain permission where required.
+You can then create a Pull Request on GitHub.
 
 ---
 
-\<p align="center">   \<strong>Pradeep Nath\</strong>   \<br />   Computer Engineer | Full-Stack Developer | Graphic Designer   \<br />\<br />   \<em>Building technology. Designing experiences. Creating impact.\</em>   \<br />\<br />   © 2026 Pradeep Nath. All rights reserved. \</p>
+## Deployment with Vercel
+
+The recommended hosting platform for this Vite-based portfolio is Vercel.
+
+### Step 1: Prepare the Repository
+
+Make sure the latest project files have been pushed to GitHub.
+
+```bash
+git add .
+git commit -m "Prepare portfolio for deployment"
+git push origin main
+```
+
+### Step 2: Open Vercel
+
+Visit:
+
+https://vercel.com
+
+Sign in using your GitHub account.
+
+### Step 3: Import the Project
+
+1. Open the Vercel dashboard.
+2. Select **Add New → Project**.
+3. Find your GitHub repository.
+4. Select **Import**.
+
+### Step 4: Configure Project Settings
+
+Use these settings:
+
+| Setting | Configuration |
+|---|---|
+| Framework Preset | Vite |
+| Root Directory | `./` |
+| Install Command | `npm install` |
+| Build Command | `npm run build` |
+| Output Directory | `dist` |
+
+Vercel may automatically detect these settings.
+
+### Step 5: Deploy
+
+Click **Deploy**.
+
+Vercel will install the dependencies, execute the production build, and publish the website if the build succeeds.
+
+### Step 6: Verify Deployment
+
+Open the generated Vercel URL and verify:
+
+- Homepage loads correctly.
+- Navigation works.
+- 3D graphics render.
+- Images load.
+- Project links work.
+- Contact links work.
+- Mobile layout displays correctly.
+
+### Automatic Deployment
+
+After connecting GitHub to Vercel, pushing new commits to the configured production branch normally triggers a new deployment automatically.
+
+---
+
+## Custom Domain Configuration
+
+My personal portfolio domain:
+
+**https://pradeepnath.com.np**
+
+The domain is registered through Mercantile Communications and can be connected to Vercel.
+
+### Step 1: Add the Domain in Vercel
+
+1. Open your Vercel project.
+2. Navigate to **Settings**.
+3. Select **Domains**.
+4. Add:
+
+```text
+pradeepnath.com.np
+```
+
+5. Follow the DNS instructions shown by Vercel.
+
+### Step 2: Configure DNS
+
+Open the domain management panel provided by your domain registrar.
+
+Add or update the DNS records according to the exact values Vercel displays.
+
+Do not assume that generic DNS records are correct for every Vercel project.
+
+### Step 3: Verify Domain
+
+Return to Vercel and check the domain verification status.
+
+If the DNS records are correct, Vercel will complete domain verification.
+
+### Step 4: Enable HTTPS
+
+Vercel provisions SSL/TLS certificates for successfully configured domains.
+
+After the certificate is active, verify that the website opens using:
+
+```text
+https://pradeepnath.com.np
+```
+
+HTTPS encrypts the connection between visitors and the website.
+
+---
+
+## GitHub Pages Deployment
+
+Vercel is the recommended deployment platform for this project. GitHub Pages is an alternative for static hosting.
+
+For a repository named `PradeepNath1`, the Vite base path normally needs to be:
+
+```javascript
+base: "/PradeepNath1/"
+```
+
+This setting belongs inside the Vite configuration.
+
+For a custom domain or a GitHub user-site repository, the base path is generally:
+
+```javascript
+base: "/"
+```
+
+Configure a GitHub Pages workflow to build the project and publish the generated `dist/` directory.
+
+Refer to the official documentation:
+
+- [Vite Deployment Guide](https://vite.dev/guide/static-deploy.html)
+- [GitHub Pages Documentation](https://docs.github.com/en/pages)
+
+---
+
+## Performance and Accessibility
+
+The portfolio aims to provide a consistent experience across modern browsers and devices.
+
+### Performance Considerations
+
+- Use appropriately sized images.
+- Avoid unnecessarily large assets.
+- Optimize 3D geometry.
+- Limit expensive animation effects.
+- Use production builds for deployment.
+- Test loading performance on mobile devices.
+
+### Accessibility Considerations
+
+- Provide meaningful image alternative text.
+- Use clear navigation labels.
+- Maintain readable text contrast.
+- Support keyboard navigation where implemented.
+- Respect reduced-motion preferences where implemented.
+- Use semantic HTML elements.
+
+---
+
+## Troubleshooting
+
+### Problem 1: Node.js or npm Not Found
+
+Check installation:
+
+```bash
+node -v
+npm -v
+```
+
+If either command is unavailable, install a compatible Node.js version and reopen your terminal.
+
+### Problem 2: Dependencies Are Missing
+
+Run:
+
+```bash
+npm install
+```
+
+### Problem 3: Development Server Does Not Start
+
+Check whether the required port is already in use.
+
+Try:
+
+```bash
+npm run dev -- --port 5174
+```
+
+### Problem 4: Production Build Fails
+
+Run:
+
+```bash
+npm install
+npm run build
+```
+
+Review the terminal output for missing dependencies, incorrect imports, or syntax errors.
+
+### Problem 5: Images Are Not Displaying
+
+Verify:
+
+- The image exists.
+- The filename matches the source reference.
+- The file is in the correct directory.
+- Public assets use the correct path.
+
+For an image inside `public/`, use a path such as:
+
+```text
+/profile.jpg
+```
+
+### Problem 6: Vercel Deployment Fails
+
+Verify the following:
+
+- GitHub repository is connected.
+- `package.json` exists in the configured root directory.
+- Build command is correct.
+- Output directory is `dist`.
+- Dependencies install successfully.
+- Local production build succeeds.
+
+### Problem 7: Custom Domain Is Not Working
+
+Check:
+
+- DNS records match Vercel's instructions.
+- No conflicting DNS records exist.
+- Domain verification is complete.
+- SSL certificate provisioning has completed.
+
+DNS changes may take time to propagate.
+
+---
+
+## Future Development
+
+The portfolio is intended to evolve as my technical experience and professional work grow.
+
+Potential future improvements include:
+
+- [ ] Advanced interactive 3D environment.
+- [ ] Detailed 3D computer-engineering workspace.
+- [ ] More interactive project demonstrations.
+- [ ] Dedicated project detail pages.
+- [ ] Technical blog and articles.
+- [ ] Downloadable professional CV.
+- [ ] Backend-powered contact form.
+- [ ] Dark and light theme switching.
+- [ ] Advanced search-engine optimization.
+- [ ] Website analytics.
+- [ ] Performance optimization for mobile devices.
+- [ ] English and Nepali language support.
+- [ ] More interactive animations and transitions.
+
+---
+
+## Contact
+
+For professional inquiries, technical discussions, collaborations, and project opportunities, you can connect through the following platforms.
+
+| Platform | Link |
+|---|---|
+| Portfolio | [pradeepnath.com.np](https://pradeepnath.com.np) |
+| GitHub | [PradeepNath1](https://github.com/PradeepNath1) |
+| LinkedIn | Add your LinkedIn profile |
+| Email | Add your professional email |
+
+---
+
+## License
+
+This repository is maintained as a personal portfolio project.
+
+Unless a separate license is included in the repository, no permission is granted to redistribute, modify, or commercially reuse the project's original branding, personal content, or assets.
+
+Third-party libraries and dependencies remain subject to their respective licenses.
+
+---
+
+## Acknowledgements
+
+This project uses open-source technologies and tools, including:
+
+- [React](https://react.dev/)
+- [Vite](https://vite.dev/)
+- [Three.js](https://threejs.org/)
+- [React Three Fiber](https://r3f.docs.pmnd.rs/)
+- [Drei](https://drei.docs.pmnd.rs/)
+- [Framer Motion](https://motion.dev/)
+- [Lucide](https://lucide.dev/)
+- [GitHub](https://github.com/)
+- [Vercel](https://vercel.com/)
+
+---
+
+<div align="center">
+
+# Pradeep Nath
+
+**Computer Engineer | Full-Stack Developer | Graphic Designer**
+
+*Building Technology. Designing Experiences. Creating Impact.*
+
+[Portfolio](https://pradeepnath.com.np) · [GitHub](https://github.com/PradeepNath1)
+
+**© 2026 Pradeep Nath. All Rights Reserved.**
+
+</div>
