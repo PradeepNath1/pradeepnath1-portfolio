@@ -873,8 +873,8 @@ For professional inquiries, technical discussions, collaborations, and project o
 |---|---|
 | Portfolio | [pradeepnath.com.np](https://pradeepnath.com.np) |
 | GitHub | [PradeepNath1](https://github.com/PradeepNath1) |
-| LinkedIn | Add your LinkedIn profile |
-| Email | Add your professional email |
+| LinkedIn |[ Pradeep Nath ](https://www.linkedin.com/in/pradeep-nath-437375316/)|
+| Email | Pradeepnathofficial@gmail.com |
 
 ---
 
